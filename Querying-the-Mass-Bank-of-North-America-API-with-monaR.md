@@ -1,17 +1,9 @@
-Querying the Mass Bank of North America API with monaR
-================
-
+An introduction to using the MoNA API with monaR
+===========
 ``` r
+devtools::install_github('gjgetzinger/monaR')
 library(monaR)
 library(dplyr)
-#> 
-#> Attaching package: 'dplyr'
-#> The following objects are masked from 'package:stats':
-#> 
-#>     filter, lag
-#> The following objects are masked from 'package:base':
-#> 
-#>     intersect, setdiff, setequal, union
 ```
 
 # Introduction
